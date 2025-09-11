@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <title>Mony Mekin Skils - Nasreen Fatima</title>
+  <meta name="description" content="Learn real, skill-based & sustainable online income with Nasreen Fatima. Daily mentorship, step-by-step training, and community support."/>
+  <meta name="theme-color" content="#000000"/>
 
-  <!-- Meta Pixel Code (ID: 1304083540655794) -->
+  <!-- Meta Pixel Code (ID: 2118189882032424) -->
   <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -15,435 +17,360 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1304083540655794');
+    fbq('init', '790551034134259');
     fbq('track', 'PageView');
   </script>
   <noscript>
     <img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=1304083540655794&ev=PageView&noscript=1"/>
+         src="https://www.facebook.com/tr?id=2118189882032424&ev=PageView&noscript=1"/>
   </noscript>
   <!-- End Meta Pixel Code -->
 
   <style>
-    /* Global */
-    body{margin:0;padding:0;font-family:Arial,sans-serif;background:#000;color:#ffb642;}
+    /* ====== Base ====== */
+    :root{
+      --gold:#ffb642;
+      --gold-soft:#d8b678;
+      --bg:#000;
+      --card:#1a1a1a;
+      --muted:#cfcfcf;
+      --accent:#25D366;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--gold);font-family:Arial,Helvetica,sans-serif;line-height:1.5}
+    a{color:var(--gold)}
+    img{max-width:100%;display:block}
+    .container{max-width:1000px;margin:0 auto;padding:0 16px}
+
+    /* ====== Animations ====== */
     @keyframes shakeY{0%,100%{transform:translateY(0)}25%{transform:translateY(-5px)}50%{transform:translateY(5px)}75%{transform:translateY(-3px)}}
     @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-2px)}50%{transform:translateX(2px)}75%{transform:translateX(-1px)}}
-    @keyframes fadeIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
 
-    /* Buttons */
-    .whatsapp-btn, .wa-direct{display:inline-block;background:transparent;border:2px solid #25D366;padding:12px 25px;border-radius:30px;color:#25D366;text-decoration:none;font-weight:bold;font-size:15px;transition:background .3s,transform .3s;animation:shake 2s infinite;margin:10px 0;cursor:pointer}
-    .whatsapp-btn:hover, .wa-direct:hover{background:#25D366;color:#fff;transform:scale(1.05);}
-    .video-btn{display:inline-block;padding:12px 25px;background:#ffb642;color:#000;font-weight:bold;font-size:15px;border-radius:30px;animation:shakeY 1.5s infinite;text-align:center;box-shadow:0 0 8px rgba(255,182,66,.4);margin:20px 0;}
+    /* ====== Buttons ====== */
+    .btn{display:inline-block;padding:12px 22px;border-radius:30px;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer;transition:.25s}
+    .btn-wa{border:2px solid var(--accent);color:var(--accent);background:transparent;animation:shake 2s infinite}
+    .btn-wa:hover{background:var(--accent);color:#000;transform:scale(1.04)}
+    .btn-cta{background:var(--gold);color:#000;box-shadow:0 0 8px rgba(255,182,66,.4);animation:shakeY 1.5s infinite}
+    .btn-cta:hover{transform:scale(1.03)}
 
-    /* Layout/Sections */
-    .container{max-width:900px;margin:0 auto;padding:20px;}
-    .coach-intro{padding:40px 20px;text-align:center;max-width:900px;margin:auto;}
-    .coach-tag{background:#ffb642;color:#000;padding:8px 14px;border-radius:25px;font-size:14px;display:inline-block;margin-bottom:15px;animation:shake 1s infinite;}
-    .vision-box{background:#1a1a1a;padding:15px 20px;border-radius:12px;margin-bottom:25px;box-shadow:0 0 10px rgba(255,182,66,.2);}    
-    .counters{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-bottom:30px;}
-    .counter-box{background:#1a1a1a;border-radius:10px;padding:20px 30px;box-shadow:0 0 10px rgba(255,182,66,.3);min-width:120px;}
+    /* ====== Hero / Video ====== */
+    .hero{padding:28px 0 8px;text-align:center}
+    .hero .tag{display:inline-block;background:var(--gold);color:#000;padding:6px 14px;border-radius:999px;font-weight:700}
+    .video-wrap{margin:18px auto 28px;max-width:860px}
 
-    .skills-section{padding:30px 10px;text-align:center;}
-    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:15px;justify-items:center;max-width:700px;margin:0 auto;}
-    .feature-box{background:linear-gradient(145deg,#1a1a1a,#111);padding:15px 10px;border-radius:12px;box-shadow:0 0 8px rgba(255,182,66,.15);width:100%;max-width:150px;transition:transform .3s,box-shadow .3s;cursor:pointer;}
-    .feature-box:hover{transform:translateY(-6px) scale(1.05);box-shadow:0 0 15px rgba(255,182,66,.4);}    
-    .feature-icon{font-size:25px;background:radial-gradient(circle,#ffb642,#c27803);color:#000;border-radius:50%;width:40px;height:40px;display:flex;align-items:center;justify-content:center;margin:0 auto 10px;transition:transform .4s;}
-    .feature-box:hover .feature-icon{transform:scale(1.2) rotate(10deg);}    
+    /* ====== Cards / Counters ====== */
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 0 12px rgba(255,182,66,.12)}
+    .counter{font-size:28px;font-weight:800;color:var(--gold)}
+    .counter-label{font-size:13px;color:var(--gold-soft)}
 
-    .process-section{max-width:700px;margin:40px auto;padding:0 20px;}
-    .card{background:#1a1a1a;padding:20px;border-radius:10px;box-shadow:0 0 10px rgba(255,182,66,.1);display:flex;align-items:flex-start;gap:15px;opacity:0;transform:translateX(100px);margin-bottom:20px;}
-    .animate-left{transform:translateX(-100px);}    
-    .visible{opacity:1!important;transform:translateX(0)!important;}
-    .step{background:#ffb642;color:#000;border-radius:50%;width:40px;height:40px;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:16px;flex-shrink:0;box-shadow:0 0 8px rgba(255,182,66,.4);}    
+    /* ====== Features ====== */
+    .section{padding:36px 0}
+    .section h2{margin:0 0 10px;font-size:26px;text-align:center;text-shadow:0 0 6px rgba(255,182,66,.35)}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;max-width:760px;margin:18px auto 0}
+    .feature{background:linear-gradient(145deg,#1a1a1a,#111);border-radius:12px;padding:16px;text-align:center;box-shadow:0 0 8px rgba(255,182,66,.15);transition:.25s}
+    .feature:hover{transform:translateY(-6px);box-shadow:0 0 16px rgba(255,182,66,.35)}
+    .feature .icon{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;margin:0 auto 8px;background:radial-gradient(circle,#ffb642,#c27803);color:#000;font-size:22px;font-weight:800}
 
-    .faq-section{max-width:700px;margin:auto;padding:40px 20px;background:#111;border-radius:10px;animation:fadeIn 1s both;color:#ffb642;box-shadow:0 0 12px rgba(255,182,66,.15);}    
-    .faq-item{background:#1a1a1a;border-radius:8px;margin-bottom:12px;box-shadow:0 2px 6px rgba(255,182,66,.05);overflow:hidden;transition:all .3s;}
-    .faq-question{padding:15px 20px;cursor:pointer;font-weight:bold;font-size:15px;position:relative;background:#1a1a1a;color:#f0c975;}
-    .faq-question::after{content:'▼';position:absolute;right:20px;color:#ffb642;transition:transform .3s;}
-    .faq-item.active .faq-question::after{transform:rotate(180deg);}    
-    .faq-answer{max-height:0;overflow:hidden;background:#222;padding:0 20px;font-size:14px;color:#e0d4b0;transition:all .4s;}
-    .faq-item.active .faq-answer{padding:15px 20px;max-height:500px;}
+    /* ====== Process steps ====== */
+    .steps{display:flex;flex-direction:column;gap:14px;max-width:760px;margin:24px auto 0}
+    .step{display:flex;gap:14px;align-items:flex-start;background:#121212;border:1px solid rgba(255,182,66,.12);padding:16px;border-radius:12px;opacity:0;transform:translateX(80px);transition:.45s}
+    .step.visible{opacity:1;transform:translateX(0)}
+    .step:nth-child(even){transform:translateX(-80px)}
+    .bubble{min-width:40px;height:40px;border-radius:50%;background:var(--gold);color:#000;display:flex;align-items:center;justify-content:center;font-weight:800}
 
-    .cta-section{max-width:800px;margin:40px auto;padding:50px 20px;text-align:center;background:linear-gradient(45deg,#1a1a1a,#000);border-radius:15px;box-shadow:0 0 20px rgba(255,182,66,.2);}    
-    .footer{text-align:center;font-size:13px;color:#ffb642;margin-top:30px;padding:20px 15px;border-top:1px solid rgba(255,182,66,.2);font-weight:bold;line-height:1.6;}
+    /* ====== FAQ ====== */
+    .faq{max-width:860px;margin:0 auto;background:#111;border-radius:12px;padding:22px;box-shadow:0 0 12px rgba(255,182,66,.15)}
+    .faq-item{background:#1a1a1a;border-radius:10px;margin:10px 0;overflow:hidden}
+    .faq-q{padding:14px 16px;font-weight:800;cursor:pointer;position:relative;color:#f0c975}
+    .faq-q::after{content:'▼';position:absolute;right:16px;top:14px;transition:.25s;color:var(--gold)}
+    .faq-item.active .faq-q::after{transform:rotate(180deg)}
+    .faq-a{max-height:0;overflow:hidden;background:#222;color:#e0d4b0;font-size:14px;padding:0 16px;transition:max-height .35s, padding .35s}
+    .faq-item.active .faq-a{max-height:300px;padding:12px 16px 16px}
 
-    /* Modal Form */
-    .modal{display:none;position:fixed;z-index:1000;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,.8);justify-content:center;align-items:center;}
-    .modal-content{background:#1a1a1a;padding:20px;border-radius:10px;width:90%;max-width:420px;box-shadow:0 0 15px rgba(255,182,66,.3);text-align:left;position:relative;}
-    .modal-content h2{color:#ffb642;text-align:center;margin-top:0;}
-    .modal-content label{display:block;color:#f0c975;margin:10px 0 5px;font-weight:bold;}
-    .modal-content input,.modal-content select{width:100%;padding:10px;border-radius:6px;border:1px solid #555;background:#111;color:#fff;margin-bottom:12px;}
-    .modal-content button{width:100%;padding:12px;background:#25D366;border:none;border-radius:30px;font-weight:bold;font-size:15px;color:#fff;cursor:pointer;}
-    .modal-content button:hover{background:#1da851;}
-    .close-btn{position:absolute;top:10px;right:15px;font-size:20px;color:#fff;cursor:pointer;}
+    /* ====== CTA & Footer ====== */
+    .cta{max-width:880px;margin:34px auto;padding:28px 18px;text-align:center;background:linear-gradient(45deg,#1a1a1a,#000);border-radius:14px;box-shadow:0 0 18px rgba(255,182,66,.18)}
+    .footer{border-top:1px solid rgba(255,182,66,.18);padding:18px 16px;text-align:center;font-size:13px;color:var(--gold-soft)}
 
-    @media(max-width:480px){.feature-box{max-width:100%}.counters{flex-direction:column;align-items:center}}
+    /* ====== Modal (Form) ====== */
+    .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:999;align-items:center;justify-content:center;padding:16px}
+    .modal-card{background:#141414;border:1px solid rgba(255,182,66,.2);border-radius:12px;max-width:440px;width:100%;padding:18px;box-shadow:0 0 16px rgba(255,182,66,.25)}
+    .modal-card h3{margin:0 0 12px;text-align:center}
+    .close{position:absolute;right:20px;top:16px;font-size:20px;color:#fff;cursor:pointer}
+    .field{margin-bottom:12px}
+    .label{display:block;margin:0 0 6px;color:#f0c975;font-weight:700}
+    .input,.select{width:100%;padding:10px;border-radius:8px;border:1px solid #555;background:#0e0e0e;color:#fff}
+    .submit{margin-top:8px}
+
+    /* ====== Responsive ====== */
+    @media (max-width:720px){
+      .grid-3{grid-template-columns:1fr;gap:10px}
+      .video-wrap{margin:12px auto 24px}
+    }
   </style>
 </head>
 <body>
 
-  <!-- Top CTA -->
-  <div style="text-align:center;margin-top:30px;">
-    <div class="video-btn">👇 First Watch This Full Video 👇</div>
-  </div>
+  <!-- ====== HERO / VIDEO ====== -->
+  <header class="hero container">
+    <div class="tag">👩‍🏫 Your Coach</div>
+    <h1 style="margin:12px 0 6px">Hi, Nasreen Fatima this side!</h1>
+    <p style="margin:0 0 14px">🏡 Student • 💻 Freelancer • 🎯 Online Money Maker Coach</p>
 
-  <!-- Video -->
-  <div style="text-align:center;">
-    <iframe width="100%" height="315"
-      src="https://www.youtube.com/embed/ATv9MhH5FfY?si=VE8GYZpzUHYOh1IF"
-      title="YouTube video player" frameborder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-      allowfullscreen
-      style="max-width:800px;border:0;margin-bottom:30px;"></iframe>
-  </div>
+    <div class="video-wrap">
+      <div class="btn btn-cta" style="margin-bottom:10px;">👇 First Watch This Full Video 👇</div>
+      <iframe width="100%" height="315"
+        src="https://www.youtube.com/embed/ATv9MhH5FfY?rel=0"
+        title="Intro Video" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen style="border:0;border-radius:10px"></iframe>
+    </div>
 
-  <!-- Coach Intro -->
-  <div class="coach-intro">
-    <div class="coach-tag">👩‍🏫 Your Coach</div>
-    <h2 style="font-size:26px;margin:10px 0 20px;">Hi, Nasreen Fatima this side!</h2>
-    <ul style="list-style:none;padding:0;margin:0 auto 20px;max-width:300px;text-align:left;">
-      <li style="margin-bottom:10px;font-size:18px;">🏡 Ek Student</li>
-      <li style="margin-bottom:10px;font-size:18px;">💻 Freelancer</li>
-      <li style="margin-bottom:10px;font-size:18px;">🎯 Aur Online Money Maker Coach hoon</li>
-    </ul>
-
-    <div class="vision-box">
-      <strong style="display:block;margin-bottom:10px;">🎯 Mera Vision Simple Hai:</strong>
-      <div style="font-weight:bold;">"Empowering Females" - Har us ladki ke liye jo sirf sapne sochti nahi, unhe jeena chahti hai.</div>
+    <div class="card" style="margin:18px auto;max-width:860px">
+      <div style="font-weight:800;margin-bottom:8px">🎯 Mera Vision Simple Hai</div>
+      <div>"Empowering Females" — har us ladki ke liye jo sirf sapne sochti nahi, unhe jeena chahti hai.</div>
     </div>
 
     <!-- Counters -->
-    <div class="counters">
-      <div class="counter-box">
-        <div class="counter" data-target="2" style="font-size:26px;font-weight:bold;color:#ffb642;">0</div>
-        <div style="font-size:14px;color:#d8b678;">Years Experience</div>
+    <div class="grid-3" style="max-width:860px;margin:16px auto 0">
+      <div class="card" style="text-align:center">
+        <div class="counter" data-target="2">0</div>
+        <div class="counter-label">Years Experience</div>
       </div>
-      <div class="counter-box">
-        <div class="counter" data-target="1000" style="font-size:26px;font-weight:bold;color:#ffb642;">0</div>
-        <div style="font-size:14px;color:#d8b678;">Students Helped</div>
+      <div class="card" style="text-align:center">
+        <div class="counter" data-target="1000">0</div>
+        <div class="counter-label">Students Helped</div>
       </div>
-      <div class="counter-box">
-        <div class="counter" data-target="150000" style="font-size:26px;font-weight:bold;color:#ffb642;">₹0</div>
-        <div style="font-size:14px;color:#d8b678;">Monthly Earning (₹)</div>
+      <div class="card" style="text-align:center">
+        <div class="counter" data-target="150000">₹0</div>
+        <div class="counter-label">Monthly Earning (₹)</div>
       </div>
     </div>
 
-    <!-- DIRECT WhatsApp button (opens WhatsApp with fixed message + fires Contact event) -->
-    <a href="#" class="wa-direct" data-message="Hello Nasreen mam, I am intrested in this work ple share me work detels">💬 Click to Message on WhatsApp</a>
-  </div>
+    <div style="margin:18px 0 8px">
+      <!-- DIRECT WhatsApp button: opens WhatsApp with fixed message and fires Contact event -->
+      <a href="#" class="btn btn-wa wa-direct" data-message="Hye nasreen mam i am intreted in this work pls share me work detels">💬 Click to Message on WhatsApp</a>
+    </div>
+  </header>
 
-  <!-- Skills -->
-  <div class="skills-section">
-    <h2 style="font-size:24px;margin-bottom:10px;color:#ffb642;text-shadow:0 0 6px rgba(255,182,66,.4);">🌱 Aap Yahan Seekhenge</h2>
-    <p style="color:#d8b678;margin-bottom:30px;font-size:14px;">Real, skill-based aur sustainable online income opportunity</p>
-
+  <!-- ====== FEATURES ====== -->
+  <section class="section container">
+    <h2>🌱 Aap Yahan Seekhenge</h2>
+    <p style="text-align:center;color:var(--gold-soft);margin:0 0 14px">Real, skill-based aur sustainable online income opportunity</p>
     <div class="features">
-      <div class="feature-box">
-        <div class="feature-icon">✨</div>
-        <div style="font-weight:bold;font-size:13px;color:#ffb642;margin-bottom:6px;">Digital Skills</div>
-        <div style="color:#cfcfcf;font-size:12px;">Market skills in demand</div>
-      </div>
-      <div class="feature-box">
-        <div class="feature-icon">📞</div>
-        <div style="font-weight:bold;font-size:13px;color:#ffb642;margin-bottom:6px;">Phone Se Kaam</div>
-        <div style="color:#cfcfcf;font-size:12px;">Work via phone</div>
-      </div>
-      <div class="feature-box">
-        <div class="feature-icon">⏰</div>
-        <div style="font-weight:bold;font-size:13px;color:#ffb642;margin-bottom:6px;">Flexible Timing</div>
-        <div style="color:#cfcfcf;font-size:12px;">Work on your schedule</div>
-      </div>
-      <div class="feature-box">
-        <div class="feature-icon">🎯</div>
-        <div style="font-weight:bold;font-size:13px;color:#ffb642;margin-bottom:6px;">Online Identity</div>
-        <div style="color:#cfcfcf;font-size:12px;">Build your presence</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Process -->
-  <section class="process-section">
-    <h2 style="text-align:center;font-size:26px;margin-bottom:30px;text-shadow:0 0 8px rgba(255,182,66,.2);">✨ What Happens When You Join?</h2>
-
-    <div style="display:flex;flex-direction:column;gap:20px;">
-      <div class="card animate-left">
-        <div class="step">1</div>
-        <div>
-          <h3 style="margin:0 0 6px;font-size:16px;color:#ffb642;">Instant Connection</h3>
-          <p style="margin:0;font-size:14px;color:#ccc;">As soon as you message on WhatsApp, you instantly connect with me (Nasreen Fatima) for personal guidance.</p>
-        </div>
-      </div>
-
-      <div class="card animate-right">
-        <div class="step">2</div>
-        <div>
-          <h3 style="margin:0 0 6px;font-size:16px;color:#ffb642;">Complete Access</h3>
-          <p style="margin:0;font-size:14px;color:#ccc;">Unlock step-by-step training and support system designed to help you grow fast.</p>
-        </div>
-      </div>
-
-      <div class="card animate-left">
-        <div class="step">3</div>
-        <div>
-          <h3 style="margin:0 0 6px;font-size:16px;color:#ffb642;">Daily Mentorship</h3>
-          <p style="margin:0;font-size:14px;color:#ccc;">Get guidance, motivation & support daily to keep you moving forward.</p>
-        </div>
-      </div>
-
-      <div class="card animate-right">
-        <div class="step">4</div>
-        <div>
-          <h3 style="margin:0 0 6px;font-size:16px;color:#ffb642;">Start Earning</h3>
-          <p style="margin:0;font-size:14px;color:#ccc;">Begin your online journey with full confidence from Week 1.</p>
-        </div>
-      </div>
-    </div>
-
-    <div style="text-align:center;margin-top:30px;">
-      <!-- another direct WA button -->
-      <a href="#" class="wa-direct" data-message="Hello Nasreen mam, I am intrested in this work ple share me work detels">💬 Click to Message on WhatsApp</a>
+      <div class="feature"><div class="icon">✨</div><div style="font-weight:800">Digital Skills</div><div style="color:var(--muted);font-size:13px">Market skills in demand</div></div>
+      <div class="feature"><div class="icon">📞</div><div style="font-weight:800">Phone Se Kaam</div><div style="color:var(--muted);font-size:13px">Work via phone</div></div>
+      <div class="feature"><div class="icon">⏰</div><div style="font-weight:800">Flexible Timing</div><div style="color:var(--muted);font-size:13px">Your schedule</div></div>
+      <div class="feature"><div class="icon">🎯</div><div style="font-weight:800">Online Identity</div><div style="color:var(--muted);font-size:13px">Build presence</div></div>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section class="faq-section">
-    <h2>Frequently Asked Questions</h2>
-    <p>"What work will I do?", "Is this legit?", "How much time will I need?"</p>
-
-    <div class="faq-item">
-      <div class="faq-question">What kind of work will I be doing?</div>
-      <div class="faq-answer">You'll be learning in-demand digital skills like social media management, content creation, digital marketing, and online business strategies. The work is completely legitimate and skill-based.</div>
+  <!-- ====== PROCESS ====== -->
+  <section class="section container">
+    <h2>✨ What Happens When You Join?</h2>
+    <div class="steps">
+      <div class="step"><div class="bubble">1</div><div><b>Instant Connection</b><br/><span style="color:#ccc">Message on WhatsApp and connect with me for personal guidance.</span></div></div>
+      <div class="step"><div class="bubble">2</div><div><b>Complete Access</b><br/><span style="color:#ccc">Step-by-step training & support system to grow fast.</span></div></div>
+      <div class="step"><div class="bubble">3</div><div><b>Daily Mentorship</b><br/><span style="color:#ccc">Guidance, motivation & support daily.</span></div></div>
+      <div class="step"><div class="bubble">4</div><div><b>Start Earning</b><br/><span style="color:#ccc">Begin your journey with confidence from Week 1.</span></div></div>
     </div>
 
-    <div class="faq-item">
-      <div class="faq-question">When can I expect to start earning?</div>
-      <div class="faq-answer">Most of my students start seeing income within the first month of consistent effort. However, sustainable income typically builds up over 2-3 months as you develop your skills.</div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-question">Do I need any prior experience or technical knowledge?</div>
-      <div class="faq-answer">No prior experience needed! I'll guide you step-by-step from basics to advanced. All you need is a smartphone, internet connection, and willingness to learn.</div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-question">What support will I get after joining?</div>
-      <div class="faq-answer">You'll get daily mentorship, 24/7 WhatsApp support, weekly group calls, and access to our community of successful students. I personally guide each student.</div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-question">Is there any investment required?</div>
-      <div class="faq-answer">The training program has a nominal fee which covers all materials, personal mentorship, and ongoing support. No hidden costs or additional investments required.</div>
+    <div style="text-align:center;margin-top:18px">
+      <!-- another direct WA button (same behavior) -->
+      <a href="#" class="btn btn-wa wa-direct" data-message="Hye nasreen mam i am intreted in this work pls share me work detels">💬 Click to Message on WhatsApp</a>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="cta-section">
-    <div style="font-size:28px;font-weight:bold;margin-bottom:10px;">Ready to Transform Your Life?</div>
-    <div style="font-size:15px;margin-bottom:30px;color:#d8b678;">Join thousands of women who have already started their journey to financial independence</div>
+  <!-- ====== FAQ ====== -->
+  <section class="section">
+    <div class="container faq">
+      <h2 style="text-align:center;margin:0 0 8px">Frequently Asked Questions</h2>
+      <p style="text-align:center;margin:0 0 12px;color:var(--gold-soft)">“What will I do?”, “Is this legit?”, “How much time do I need?”</p>
 
-    <div style="background:rgba(255,182,66,.05);padding:25px 20px;border-radius:12px;margin-bottom:25px;border:1px solid rgba(255,182,66,.2);">
-      <h3 style="font-size:18px;margin-bottom:10px;">📱 How to Get Started?</h3>
-      <p style="font-weight:bold;color:#ffb642;">Bas mujhe WhatsApp par message karein with these details:</p>
-      <div style="display:flex;flex-wrap:wrap;gap:15px;justify-content:center;margin-top:15px;">
-        <div style="background:#1a1a1a;padding:12px 18px;border-radius:8px;font-size:14px;border:1px solid rgba(255,182,66,.2);color:#f0c975;">📋 <strong>Name:</strong> Your Full Name</div>
-        <div style="background:#1a1a1a;padding:12px 18px;border-radius:8px;font-size:14px;border:1px solid rgba(255,182,66,.2);color:#f0c975;">🎂 <strong>Age:</strong> Your Age</div>
-        <div style="background:#1a1a1a;padding:12px 18px;border-radius:8px;font-size:14px;border:1px solid rgba(255,182,66,.2);color:#f0c975;">💼 <strong>Profession:</strong> Current Status</div>
+      <div class="faq-item">
+        <div class="faq-q">What kind of work will I be doing?</div>
+        <div class="faq-a">You'll learn in-demand digital skills like social media management, content creation, digital marketing, and online business strategies. Pure skill-based & legitimate.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">When can I expect to start earning?</div>
+        <div class="faq-a">Most students start seeing income within the first month of consistent effort. Sustainable income typically builds over 2–3 months.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do I need prior experience?</div>
+        <div class="faq-a">No prior experience needed — I'll guide you step-by-step from basics to advanced.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How much time daily do I need?</div>
+        <div class="faq-a">Ideally 2–3 hours/day is enough to start getting results. Flexibility is there — manage as per your schedule.</div>
       </div>
     </div>
-
-    <p style="font-weight:bold;color:#f5d98c;">📌 <strong>Save My Number First:</strong> +91 9310698579</p>
-
-    <!-- Direct WA button here too -->
-    <a href="#" class="wa-direct" data-message="Hello Nasreen mam, I am intrested in this work ple share me work detels">💬 Click to Message on WhatsApp</a>
-
-    <div style="background:rgba(255,182,66,.05);padding:20px 15px;border-radius:12px;margin:25px auto;max-width:400px;border:1px solid rgba(255,182,66,.15);">
-      <h4 style="font-size:17px;margin-bottom:8px;color:#ffb642;">⏳ Within 24 hours, you'll get:</h4>
-      <p style="font-size:14px;margin-bottom:10px;color:#d8b678;font-weight:bold;">✅ Clear Roadmap</p>
-    </div>
-
-    <div style="font-size:14px;line-height:1.6;color:#cfcfcf;margin-top:25px;">
-      ✨ Empower her with skills • 🌈 Support her with vision • 🚀 Watch her dreams turn into direction<br><br>
-      ❤️ <strong style="color:#ffb642;">With Strength & Sincerity, Nasreen Fatima</strong><br>
-      👩 Empowering Females to Empower
-    </div>
   </section>
 
-  <!-- Instagram -->
-  <section style="background:#000;padding:30px 10px;text-align:center;">
-    <h2 style="color:#ffb642;font-size:20px;margin-bottom:15px;">📱 Follow on Instagram</h2>
-    <div style="display:flex;justify-content:center;align-items:center;gap:25px;flex-wrap:wrap;">
-      <a href="https://www.instagram.com/nasreen__31?igsh=MXRwMHUxbjViYzh4MA==" target="_blank" style="display:flex;align-items:center;gap:8px;text-decoration:none;">
-        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" style="width:20px;height:20px;">
-        <span style="color:#ffb642;font-size:14px;font-weight:bold;">@nasreen__31</span>
-      </a>
-      <a href="https://www.instagram.com/nasreenfatima_41?igsh=bmk3NnA3N2Jvc3Zq" target="_blank" style="display:flex;align-items:center;gap:8px;text-decoration:none;">
-        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" style="width:20px;height:20px;">
-        <span style="color:#ffb642;font-size:14px;font-weight:bold;">@nasreenfatima_41</span>
-      </a>
-    </div>
+  <!-- ====== CTA ====== -->
+  <section class="cta container">
+    <h2 style="margin:0 0 6px">🚀 Ready To Start?</h2>
+    <p style="margin:0 0 14px;color:var(--gold-soft)">Click below to connect with me on WhatsApp and kickstart your journey!</p>
+    <a href="#" class="btn btn-wa wa-direct" data-message="Hye nasreen mam i am intreted in this work pls share me work detels">💬 Send Message on WhatsApp</a>
   </section>
 
-  <!-- Footer -->
-  <div class="footer">
-    ⚠️ This page is protected by copyright. Unauthorized use is strictly prohibited.<br>
-    🔧 Built by <a href="https://adhabits.in" target="_blank" style="color:#ffb642;text-decoration:none;">AdHabits.in</a>
-  </div>
+  <!-- ====== Footer ====== -->
+  <footer class="footer container">
+    <div>Made with ❤️ by Nasreen Fatima • All Rights Reserved © 2025</div>
+    <div style="margin-top:6px">Disclaimer: This is not a get-rich-quick scheme. It requires learning and consistent effort.</div>
+  </footer>
 
-  <!-- Modal Form (kept, but buttons now direct-link to WhatsApp) -->
-  <div class="modal" id="formModal">
-    <div class="modal-content">
-      <span class="close-btn" id="formCloseBtn">✖</span>
-      <h2>Fill This Form</h2>
-      <form id="leadForm">
-        <label>Name:</label>
-        <input type="text" id="name" name="name" required />
-        <label>Phone:</label>
-        <input type="text" id="phone" name="phone" required />
-        <label>Age:</label>
-        <input type="number" id="age" name="age" required />
-        <label>Gender:</label>
-        <select id="gender" name="gender" required>
-          <option value="">--Select Gender--</option>
-          <option>Female</option>
-          <option>Male</option>
-          <option>Other</option>
-        </select>
-        <label>Profession:</label>
-        <select id="profession" name="profession" required>
-          <option value="">--Select Profession--</option>
-          <option>Student</option>
-          <option>Job Person</option>
-          <option>Business Owner</option>
-          <option>House Wife</option>
-        </select>
-        <button type="submit">Send msg on WhatsApp</button>
+  <!-- ====== Modal (Form) ====== -->
+  <!-- NOTE: modal still available — form continues to submit to Google Apps Script and then opens WhatsApp from submit -->
+  <div class="modal" id="leadModal" aria-hidden="true">
+    <div class="modal-card">
+      <span class="close" id="closeLead">✖</span>
+      <h3>Fill This Form</h3>
+      <form id="leadForm" novalidate>
+        <div class="field">
+          <label for="name" class="label">Name</label>
+          <input id="name" class="input" type="text" required placeholder="Your full name"/>
+        </div>
+        <div class="field">
+          <label for="phone" class="label">Phone</label>
+          <input id="phone" class="input" type="tel" required placeholder="10-digit mobile"/>
+        </div>
+        <div class="field">
+          <label for="age" class="label">Age</label>
+          <input id="age" class="input" type="number" required placeholder="Your age"/>
+        </div>
+        <div class="field">
+          <label for="gender" class="label">Gender</label>
+          <select id="gender" class="select" required>
+            <option value="">--Select Gender--</option>
+            <option>Female</option><option>Male</option><option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="profession" class="label">Profession</label>
+          <select id="profession" class="select" required>
+            <option value="">--Select Profession--</option>
+            <option>Student</option><option>Job Person</option>
+            <option>Business Owner</option><option>House Wife</option>
+          </select>
+        </div>
+        <button type="submit" class="btn submit" style="background:var(--accent);border:none;color:#000">Send msg on WhatsApp</button>
       </form>
     </div>
   </div>
 
-  <!-- Scripts -->
+  <!-- ====== Scripts ====== -->
   <script>
-    // GA stub (optional)
+    // GA stub to avoid errors if gtag is called
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}    
+    function gtag(){ dataLayer.push(arguments); }
 
     // Counters
-    document.addEventListener('DOMContentLoaded', () => {
-      const counters = document.querySelectorAll('.counter');
-      let counted = false;
-      const doCount = () => {
-        counters.forEach(counter => {
-          const target = +counter.getAttribute('data-target');
-          let current = +counter.innerText.replace(/[^\d]/g, '') || 0;
-          const isMoney = String(counter.innerText).includes('₹');
-          const step = Math.max(1, Math.floor(target / 120));
-          const tick = () => {
-            current = Math.min(target, current + step);
-            if (isMoney) {
-              counter.innerText = '₹' + current.toLocaleString();
-            } else {
-              counter.innerText = current.toLocaleString();
-            }
-            if (current < target) requestAnimationFrame(tick);
-          };
-          tick();
+    (function(){
+      const els = document.querySelectorAll('.counter');
+      const start = el=>{
+        const target = +el.getAttribute('data-target');
+        let curr = +String(el.textContent).replace(/[^\d]/g,'') || 0;
+        const isMoney = el.textContent.includes('₹');
+        const step = Math.max(1, Math.ceil(target/120));
+        const tick = () => {
+          curr = Math.min(target, curr + step);
+          el.textContent = isMoney ? ('₹' + curr.toLocaleString()) : curr.toLocaleString();
+          if(curr < target) requestAnimationFrame(tick);
+        };
+        tick();
+      };
+      const io = new IntersectionObserver(entries=>{
+        entries.forEach(en=>{ if(en.isIntersecting){ start(en.target); io.unobserve(en.target);} });
+      }, {threshold:0.3});
+      els.forEach(e=>io.observe(e));
+    })();
+
+    // Process steps reveal
+    (function(){
+      const steps = document.querySelectorAll('.step');
+      const show = () => {
+        steps.forEach(s=>{
+          const top = s.getBoundingClientRect().top;
+          if(top < window.innerHeight*0.9) s.classList.add('visible');
         });
       };
+      show();
+      window.addEventListener('scroll', show);
+    })();
 
-      const onScroll = () => {
-        const trigger = document.querySelector('.counter');
-        if (!counted && trigger && trigger.getBoundingClientRect().top < window.innerHeight) {
-          counted = true;
-          doCount();
-        }
-      };
-      window.addEventListener('scroll', onScroll);
-      onScroll();
-
-      // FAQ toggle
-      document.querySelectorAll('.faq-item').forEach(item => {
-        item.querySelector('.faq-question').onclick = () => item.classList.toggle('active');
-      });
-
-      // Scroll animations for cards
-      const cards = document.querySelectorAll('.card');
-      const observer = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.3 });
-      cards.forEach(card => observer.observe(card));
+    // FAQ toggle
+    document.querySelectorAll('.faq-q').forEach(q=>{
+      q.addEventListener('click',()=>q.parentElement.classList.toggle('active'));
     });
 
-    // Modal logic (kept for form usage)
-    const formModal = document.getElementById('formModal');
-    document.getElementById('formCloseBtn').addEventListener('click', ()=> formModal.style.display='none');
-    window.addEventListener('click', e => { if(e.target === formModal) formModal.style.display = 'none'; });
+    // Modal open/close (still usable if you want to open the modal manually via other triggers)
+    const modal = document.getElementById('leadModal');
+    const closeBtn = document.getElementById('closeLead');
+    closeBtn.addEventListener('click', ()=>{ modal.style.display='none'; modal.setAttribute('aria-hidden','true'); });
+    window.addEventListener('click', e=>{ if(e.target===modal){ modal.style.display='none'; modal.setAttribute('aria-hidden','true'); } });
 
-    // WHATSAPP number and default message
-    const WHATSAPP_NUMBER = '919310698579'; // +91 9310698579 (as provided)
-    const DEFAULT_MSG = 'Hello Nasreen mam, I am intrested in this work ple share me work detels';
-
-    // Attach handler to all direct WA buttons (class: wa-direct)
+    // ====== WhatsApp direct buttons: open WA with fixed message and track Contact event ======
     (function(){
+      const WA_NUMBER = '918368923089'; // +91 9220810281 (change if needed)
       const waButtons = document.querySelectorAll('.wa-direct');
-      waButtons.forEach(btn => {
+
+      waButtons.forEach(btn=>{
         btn.addEventListener('click', function(e){
           e.preventDefault();
-          const raw = (this.getAttribute('data-message') || DEFAULT_MSG).trim();
-          const text = encodeURIComponent(raw);
+          // message from data-message attribute; fallback to default if empty
+          const rawMsg = (this.getAttribute('data-message') || 'Hello mam, I am interested').trim();
+          const msg = encodeURIComponent(rawMsg);
 
           // Fire Contact event for FB pixel
-          try {
+          try{
             if (typeof fbq === 'function') {
               fbq('track', 'Contact');
             }
-          } catch (err) {}
+          }catch(err){ /* ignore */ }
 
-          // Open WhatsApp (new tab)
-          const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
-          window.open(url, '_blank', 'noopener');
+          // open whatsapp in new tab
+          const link = `https://wa.me/${WA_NUMBER}?text=${msg}`;
+          window.open(link, '_blank', 'noopener');
         });
       });
     })();
 
-    // Form submit: send to Google Sheet, fire Lead, open WA with fixed message
+    // Form submit -> Google Sheet + Lead pixel + WhatsApp redirect (same as before)
     (function(){
       const leadForm = document.getElementById('leadForm');
-      leadForm.addEventListener('submit', async (e) => {
+      const WA_NUMBER = '918368923089'; // keep same number
+      leadForm.addEventListener('submit', e=>{
         e.preventDefault();
 
-        const name = document.getElementById('name').value.trim();
-        const phone = document.getElementById('phone').value.trim();
-        const age = document.getElementById('age').value.trim();
-        const gender = document.getElementById('gender').value;
-        const profession = document.getElementById('profession').value;
+        const data = {
+          name: document.getElementById('name').value.trim(),
+          phone: document.getElementById('phone').value.trim(),
+          age: document.getElementById('age').value.trim(),
+          gender: document.getElementById('gender').value,
+          profession: document.getElementById('profession').value
+        };
 
-        const data = { name, phone, age, gender, profession };
-
-        // Send to Google Apps Script (best-effort; errors ignored)
-        try {
+        // send to Google Apps Script (best-effort; errors ignored to avoid blocking user)
+        try{
           fetch('https://script.google.com/macros/s/AKfycbzR34QN8EQCmp6pJsI9LCsvJhS5Ts2PpeO5UGZ7jAeLXZ4lMhxmIk8NN0hmoKc54DCCXw/exec', {
-            method: 'POST',
+            method:'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(data)
           }).catch(()=>{});
-        } catch (err) {}
+        }catch(err){}
 
-        // Fire Lead event
-        try { if (typeof fbq === 'function') fbq('track','Lead', { value: 0.00, currency: 'INR' }); } catch(e){}
+        // fire Lead pixel
+        try{ if (typeof fbq === 'function'){ fbq('track','Lead', {value:0.00, currency:'INR'}); } }catch(err){}
 
-        // Open WhatsApp with fixed message (same consistent message)
-        const text = encodeURIComponent(DEFAULT_MSG);
-        const link = `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
+        // open WhatsApp with a fixed message (keeps same message used elsewhere)
+        const msg = encodeURIComponent('Hye nasreen mam i am intreted in this work pls share me work detels');
+        const link = `https://wa.me/${WA_NUMBER}?text=${msg}`;
         window.open(link, '_blank', 'noopener');
 
-        // Close modal
-        formModal.style.display = 'none';
+        // close modal
+        modal.style.display='none';
+        modal.setAttribute('aria-hidden','true');
       });
     })();
   </script>
