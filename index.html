@@ -4,25 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Mony Mekin Skils - Nasreen Fatima</title>
-  <meta name="description" content="Learn real, skill-based & sustainable online income with Nasreen Fatima. Daily mentorship, flexible timing, mobile-friendly."/>
-  <meta name="theme-color" content="#000000"/>
 
-  <!-- Meta Pixel Code (ID: 2118189882032424) -->
+  <!-- Meta Pixel Code (ID: 1304083540655794) -->
   <script>
-    !function(f,b,e,v,n,t,s){
-      if(f.fbq) return; n=f.fbq=function(){ n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments) };
-      if(!f._fbq) f._fbq=n; n.push=n; n.loaded=!0; n.version='2.0';
-      n.queue=[]; t=b.createElement(e); t.async=!0;
-      t.src=v; s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)
-    }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '2118189882032424');
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1304083540655794');
     fbq('track', 'PageView');
   </script>
   <noscript>
     <img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=2118189882032424&ev=PageView&noscript=1"/>
+      src="https://www.facebook.com/tr?id=1304083540655794&ev=PageView&noscript=1"/>
   </noscript>
   <!-- End Meta Pixel Code -->
 
@@ -34,8 +32,8 @@
     @keyframes fadeIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
 
     /* Buttons */
-    .whatsapp-btn{display:inline-block;background:transparent;border:2px solid #25D366;padding:12px 25px;border-radius:30px;color:#25D366;text-decoration:none;font-weight:bold;font-size:15px;transition:background .3s,transform .3s;animation:shake 2s infinite;margin:10px 0;cursor:pointer}
-    .whatsapp-btn:hover{background:#25D366;color:#fff;transform:scale(1.05);}
+    .whatsapp-btn, .wa-direct{display:inline-block;background:transparent;border:2px solid #25D366;padding:12px 25px;border-radius:30px;color:#25D366;text-decoration:none;font-weight:bold;font-size:15px;transition:background .3s,transform .3s;animation:shake 2s infinite;margin:10px 0;cursor:pointer}
+    .whatsapp-btn:hover, .wa-direct:hover{background:#25D366;color:#fff;transform:scale(1.05);}
     .video-btn{display:inline-block;padding:12px 25px;background:#ffb642;color:#000;font-weight:bold;font-size:15px;border-radius:30px;animation:shakeY 1.5s infinite;text-align:center;box-shadow:0 0 8px rgba(255,182,66,.4);margin:20px 0;}
 
     /* Layout/Sections */
@@ -131,11 +129,11 @@
       </div>
     </div>
 
-    <!-- OPEN FORM BUTTON -->
-    <button class="whatsapp-btn open-form">💬 Click to Message on WhatsApp</button>
+    <!-- DIRECT WhatsApp button (opens WhatsApp with fixed message + fires Contact event) -->
+    <a href="#" class="wa-direct" data-message="Hello Nasreen mam, I am intrested in this work ple share me work detels">💬 Click to Message on WhatsApp</a>
   </div>
 
-  <!-- Skills Section -->
+  <!-- Skills -->
   <div class="skills-section">
     <h2 style="font-size:24px;margin-bottom:10px;color:#ffb642;text-shadow:0 0 6px rgba(255,182,66,.4);">🌱 Aap Yahan Seekhenge</h2>
     <p style="color:#d8b678;margin-bottom:30px;font-size:14px;">Real, skill-based aur sustainable online income opportunity</p>
@@ -164,7 +162,7 @@
     </div>
   </div>
 
-  <!-- Process Section -->
+  <!-- Process -->
   <section class="process-section">
     <h2 style="text-align:center;font-size:26px;margin-bottom:30px;text-shadow:0 0 8px rgba(255,182,66,.2);">✨ What Happens When You Join?</h2>
 
@@ -203,11 +201,12 @@
     </div>
 
     <div style="text-align:center;margin-top:30px;">
-      <button class="whatsapp-btn open-form">💬 Click to Message on WhatsApp</button>
+      <!-- another direct WA button -->
+      <a href="#" class="wa-direct" data-message="Hello Nasreen mam, I am intrested in this work ple share me work detels">💬 Click to Message on WhatsApp</a>
     </div>
   </section>
 
-  <!-- FAQ Section -->
+  <!-- FAQ -->
   <section class="faq-section">
     <h2>Frequently Asked Questions</h2>
     <p>"What work will I do?", "Is this legit?", "How much time will I need?"</p>
@@ -224,29 +223,74 @@
 
     <div class="faq-item">
       <div class="faq-question">Do I need any prior experience or technical knowledge?</div>
-      <div class="faq-answer">No prior experience needed! I'll guide you step-by-step from basics to advanced. All you need is dedication, a smartphone/laptop, and internet connection.</div>
+      <div class="faq-answer">No prior experience needed! I'll guide you step-by-step from basics to advanced. All you need is a smartphone, internet connection, and willingness to learn.</div>
     </div>
 
     <div class="faq-item">
-      <div class="faq-question">How much time daily do I need to give?</div>
-      <div class="faq-answer">Ideally 2–3 hours daily are enough to start building results. Flexibility is there, manage as per your schedule.</div>
+      <div class="faq-question">What support will I get after joining?</div>
+      <div class="faq-answer">You'll get daily mentorship, 24/7 WhatsApp support, weekly group calls, and access to our community of successful students. I personally guide each student.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Is there any investment required?</div>
+      <div class="faq-answer">The training program has a nominal fee which covers all materials, personal mentorship, and ongoing support. No hidden costs or additional investments required.</div>
     </div>
   </section>
 
-  <!-- Final CTA -->
+  <!-- CTA -->
   <section class="cta-section">
-    <h2 style="font-size:26px;margin-bottom:15px;color:#ffb642;">🚀 Ready To Start?</h2>
-    <p style="margin-bottom:25px;color:#d8b678;">Click below to connect with me on WhatsApp right now and kickstart your journey!</p>
-    <button class="whatsapp-btn open-form">💬 Send Message on WhatsApp</button>
+    <div style="font-size:28px;font-weight:bold;margin-bottom:10px;">Ready to Transform Your Life?</div>
+    <div style="font-size:15px;margin-bottom:30px;color:#d8b678;">Join thousands of women who have already started their journey to financial independence</div>
+
+    <div style="background:rgba(255,182,66,.05);padding:25px 20px;border-radius:12px;margin-bottom:25px;border:1px solid rgba(255,182,66,.2);">
+      <h3 style="font-size:18px;margin-bottom:10px;">📱 How to Get Started?</h3>
+      <p style="font-weight:bold;color:#ffb642;">Bas mujhe WhatsApp par message karein with these details:</p>
+      <div style="display:flex;flex-wrap:wrap;gap:15px;justify-content:center;margin-top:15px;">
+        <div style="background:#1a1a1a;padding:12px 18px;border-radius:8px;font-size:14px;border:1px solid rgba(255,182,66,.2);color:#f0c975;">📋 <strong>Name:</strong> Your Full Name</div>
+        <div style="background:#1a1a1a;padding:12px 18px;border-radius:8px;font-size:14px;border:1px solid rgba(255,182,66,.2);color:#f0c975;">🎂 <strong>Age:</strong> Your Age</div>
+        <div style="background:#1a1a1a;padding:12px 18px;border-radius:8px;font-size:14px;border:1px solid rgba(255,182,66,.2);color:#f0c975;">💼 <strong>Profession:</strong> Current Status</div>
+      </div>
+    </div>
+
+    <p style="font-weight:bold;color:#f5d98c;">📌 <strong>Save My Number First:</strong> +91 9310698579</p>
+
+    <!-- Direct WA button here too -->
+    <a href="#" class="wa-direct" data-message="Hello Nasreen mam, I am intrested in this work ple share me work detels">💬 Click to Message on WhatsApp</a>
+
+    <div style="background:rgba(255,182,66,.05);padding:20px 15px;border-radius:12px;margin:25px auto;max-width:400px;border:1px solid rgba(255,182,66,.15);">
+      <h4 style="font-size:17px;margin-bottom:8px;color:#ffb642;">⏳ Within 24 hours, you'll get:</h4>
+      <p style="font-size:14px;margin-bottom:10px;color:#d8b678;font-weight:bold;">✅ Clear Roadmap</p>
+    </div>
+
+    <div style="font-size:14px;line-height:1.6;color:#cfcfcf;margin-top:25px;">
+      ✨ Empower her with skills • 🌈 Support her with vision • 🚀 Watch her dreams turn into direction<br><br>
+      ❤️ <strong style="color:#ffb642;">With Strength & Sincerity, Nasreen Fatima</strong><br>
+      👩 Empowering Females to Empower
+    </div>
+  </section>
+
+  <!-- Instagram -->
+  <section style="background:#000;padding:30px 10px;text-align:center;">
+    <h2 style="color:#ffb642;font-size:20px;margin-bottom:15px;">📱 Follow on Instagram</h2>
+    <div style="display:flex;justify-content:center;align-items:center;gap:25px;flex-wrap:wrap;">
+      <a href="https://www.instagram.com/nasreen__31?igsh=MXRwMHUxbjViYzh4MA==" target="_blank" style="display:flex;align-items:center;gap:8px;text-decoration:none;">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" style="width:20px;height:20px;">
+        <span style="color:#ffb642;font-size:14px;font-weight:bold;">@nasreen__31</span>
+      </a>
+      <a href="https://www.instagram.com/nasreenfatima_41?igsh=bmk3NnA3N2Jvc3Zq" target="_blank" style="display:flex;align-items:center;gap:8px;text-decoration:none;">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" style="width:20px;height:20px;">
+        <span style="color:#ffb642;font-size:14px;font-weight:bold;">@nasreenfatima_41</span>
+      </a>
+    </div>
   </section>
 
   <!-- Footer -->
   <div class="footer">
-    <p>Made with ❤️ by Nasreen Fatima | All Rights Reserved © 2025</p>
-    <p>Disclaimer: This is not a get-rich-quick scheme. It requires learning and consistent effort.</p>
+    ⚠️ This page is protected by copyright. Unauthorized use is strictly prohibited.<br>
+    🔧 Built by <a href="https://adhabits.in" target="_blank" style="color:#ffb642;text-decoration:none;">AdHabits.in</a>
   </div>
 
-  <!-- Modal Form -->
+  <!-- Modal Form (kept, but buttons now direct-link to WhatsApp) -->
   <div class="modal" id="formModal">
     <div class="modal-content">
       <span class="close-btn" id="formCloseBtn">✖</span>
@@ -280,69 +324,128 @@
 
   <!-- Scripts -->
   <script>
-    // Counter Animation
-    const counters = document.querySelectorAll('.counter');
-    counters.forEach(counter=>{
-      const target=+counter.getAttribute('data-target');
-      const update=()=>{let count=+counter.innerText.replace(/[^0-9]/g,'');
-        const inc=target/100;
-        if(count<target){counter.innerText=Math.ceil(count+inc);setTimeout(update,30);}
-        else{counter.innerText=target.toLocaleString();}
+    // GA stub (optional)
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}    
+
+    // Counters
+    document.addEventListener('DOMContentLoaded', () => {
+      const counters = document.querySelectorAll('.counter');
+      let counted = false;
+      const doCount = () => {
+        counters.forEach(counter => {
+          const target = +counter.getAttribute('data-target');
+          let current = +counter.innerText.replace(/[^\d]/g, '') || 0;
+          const isMoney = String(counter.innerText).includes('₹');
+          const step = Math.max(1, Math.floor(target / 120));
+          const tick = () => {
+            current = Math.min(target, current + step);
+            if (isMoney) {
+              counter.innerText = '₹' + current.toLocaleString();
+            } else {
+              counter.innerText = current.toLocaleString();
+            }
+            if (current < target) requestAnimationFrame(tick);
+          };
+          tick();
+        });
       };
-      update();
+
+      const onScroll = () => {
+        const trigger = document.querySelector('.counter');
+        if (!counted && trigger && trigger.getBoundingClientRect().top < window.innerHeight) {
+          counted = true;
+          doCount();
+        }
+      };
+      window.addEventListener('scroll', onScroll);
+      onScroll();
+
+      // FAQ toggle
+      document.querySelectorAll('.faq-item').forEach(item => {
+        item.querySelector('.faq-question').onclick = () => item.classList.toggle('active');
+      });
+
+      // Scroll animations for cards
+      const cards = document.querySelectorAll('.card');
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.3 });
+      cards.forEach(card => observer.observe(card));
     });
 
-    // Scroll Animation
-    const cards=document.querySelectorAll('.card');
-    window.addEventListener('scroll',()=>{const trigger=window.innerHeight/1.1;
-      cards.forEach(card=>{const top=card.getBoundingClientRect().top;if(top<trigger)card.classList.add('visible');});
-    });
+    // Modal logic (kept for form usage)
+    const formModal = document.getElementById('formModal');
+    document.getElementById('formCloseBtn').addEventListener('click', ()=> formModal.style.display='none');
+    window.addEventListener('click', e => { if(e.target === formModal) formModal.style.display = 'none'; });
 
-    // FAQ Toggle
-    document.querySelectorAll('.faq-question').forEach(q=>{
-      q.addEventListener('click',()=>q.parentElement.classList.toggle('active'));
-    });
+    // WHATSAPP number and default message
+    const WHATSAPP_NUMBER = '919310698579'; // +91 9310698579 (as provided)
+    const DEFAULT_MSG = 'Hello Nasreen mam, I am intrested in this work ple share me work detels';
 
-    // Modal Handling
-    const formModal=document.getElementById('formModal');
-    document.querySelectorAll('.open-form').forEach(btn=>{
-      btn.addEventListener('click',()=>formModal.style.display='flex');
-    });
-    document.getElementById('formCloseBtn').addEventListener('click',()=>formModal.style.display='none');
-    window.addEventListener('click',e=>{if(e.target===formModal)formModal.style.display='none';});
+    // Attach handler to all direct WA buttons (class: wa-direct)
+    (function(){
+      const waButtons = document.querySelectorAll('.wa-direct');
+      waButtons.forEach(btn => {
+        btn.addEventListener('click', function(e){
+          e.preventDefault();
+          const raw = (this.getAttribute('data-message') || DEFAULT_MSG).trim();
+          const text = encodeURIComponent(raw);
 
-    // Form Submission
-    const leadForm=document.getElementById('leadForm');
-    const WHATSAPP_NUMBER='919220810281'; // +91 9220810281
+          // Fire Contact event for FB pixel
+          try {
+            if (typeof fbq === 'function') {
+              fbq('track', 'Contact');
+            }
+          } catch (err) {}
 
-    leadForm.addEventListener('submit',async e=>{
-      e.preventDefault();
-      const name=document.getElementById('name').value.trim();
-      const phone=document.getElementById('phone').value.trim();
-      const age=document.getElementById('age').value.trim();
-      const gender=document.getElementById('gender').value;
-      const profession=document.getElementById('profession').value;
+          // Open WhatsApp (new tab)
+          const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
+          window.open(url, '_blank', 'noopener');
+        });
+      });
+    })();
 
-      const data={name,phone,age,gender,profession};
+    // Form submit: send to Google Sheet, fire Lead, open WA with fixed message
+    (function(){
+      const leadForm = document.getElementById('leadForm');
+      leadForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
 
-      // Send to Google Apps Script (background)
-      try{
-        fetch('https://script.google.com/macros/s/AKfycbzR34QN8EQCmp6pJsI9LCsvJhS5Ts2PpeO5UGZ7jAeLXZ4lMhxmIk8NN0hmoKc54DCCXw/exec',{
-          method:'POST',
-          body:JSON.stringify(data)
-        }).catch(()=>{});
-      }catch(e){}
+        const name = document.getElementById('name').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const age = document.getElementById('age').value.trim();
+        const gender = document.getElementById('gender').value;
+        const profession = document.getElementById('profession').value;
 
-      // Fire FB Lead Event
-      try{ fbq && fbq('track','Lead',{value:0.00,currency:'INR'}); }catch(e){}
+        const data = { name, phone, age, gender, profession };
 
-      // WhatsApp Redirect with fixed message (no details)
-      const text=encodeURIComponent('Hello Nasreen mam, I am intrested in this work ple share me work detels');
-      const link=`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
-      window.open(link,'_blank');
+        // Send to Google Apps Script (best-effort; errors ignored)
+        try {
+          fetch('https://script.google.com/macros/s/AKfycbzR34QN8EQCmp6pJsI9LCsvJhS5Ts2PpeO5UGZ7jAeLXZ4lMhxmIk8NN0hmoKc54DCCXw/exec', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
+          }).catch(()=>{});
+        } catch (err) {}
 
-      formModal.style.display='none';
-    });
+        // Fire Lead event
+        try { if (typeof fbq === 'function') fbq('track','Lead', { value: 0.00, currency: 'INR' }); } catch(e){}
+
+        // Open WhatsApp with fixed message (same consistent message)
+        const text = encodeURIComponent(DEFAULT_MSG);
+        const link = `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
+        window.open(link, '_blank', 'noopener');
+
+        // Close modal
+        formModal.style.display = 'none';
+      });
+    })();
   </script>
 </body>
 </html>
